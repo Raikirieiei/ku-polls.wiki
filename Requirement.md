@@ -1,8 +1,8 @@
 ## --Requirement for this app--
 
-- Poll can't vote before opening.
-- Every user can see the polls.
-- Poll from user can edit at anytime.
-- Poll have multiple choices.
-- User can see the polls that has been created.
-- Poll cant be voted after poll is closed.
+1.Poll can't vote before opening.
+2.Every user can see the polls.
+3.Poll from user can edit at anytime.
+4.Poll have multiple choices.
+5.User can see the polls that has been created.
+6.Poll cant be voted after poll is closed.

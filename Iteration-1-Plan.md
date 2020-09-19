@@ -1,5 +1,5 @@
 # Goal
-to Create a poll that can add question and vote.
+To Create a poll application that can add question and vote.
 
 # Features
 1. Show all the polls.

@@ -14,6 +14,6 @@ to Create a poll that can add question and vote.
 4. Code merge and commit to github correctly.
 
 # Retrospective 
-check that
+make sure the feature is ok.
 
 ## >>>[Wiki Home](../../wiki/home)<<<

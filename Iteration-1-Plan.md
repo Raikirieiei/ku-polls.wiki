@@ -11,9 +11,9 @@ to Create a poll that can add question and vote.
 1. Unit testing are all done.
 2. Website can run without error.
 3. Webpage index result are all working.
-4. Code merge and commit to github correctly.
+4. Merge the branch and commit the code to github correctly.
 
 # Retrospective 
-make sure the feature is ok.
+Make sure the feature is ok.
 
 ## >>>[Wiki Home](../../wiki/home)<<<

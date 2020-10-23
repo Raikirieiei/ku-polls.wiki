@@ -16,4 +16,4 @@ To Create a poll application that can add question and vote.
 # Retrospective 
 Make sure the feature is ok.
 
-## >>>[Wiki Home](../../wiki)<<<
+## >>>[Wiki Home](../../wiki/home)<<<

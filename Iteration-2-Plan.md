@@ -13,5 +13,3 @@ Implement the poll app, Add navigation and some error response.
 
 # Retrospective 
 Make sure the feature is ok.
-
-## >>>[Wiki Home](../../wiki/home)<<<

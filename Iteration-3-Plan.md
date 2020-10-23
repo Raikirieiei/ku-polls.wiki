@@ -15,4 +15,4 @@ Add user authentication and restrict each user to 1 vote per poll.
 # Retrospective 
 Make sure the feature is ok.
 
-## >>>[Wiki Home](../../wiki/hom
+## >>>[Wiki Home](../../wiki/home)<<<
